@@ -44,7 +44,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://campusnex.amarsai.in"><img src="cards/project-campusnex.svg" alt="CampusNex: college ERP for attendance, internal marks, exam seating and results, live"></a>
-      <p align="center"><a href="https://campusnex.amarsai.in"><b>Live demo →</b></a> &nbsp;·&nbsp; <sub>code private</sub></p>
+      <p align="center"><a href="https://campusnex.amarsai.in"><b>Live demo →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://civicintent.vercel.app"><img src="cards/project-civicintent.svg" alt="civicintent: say what you need and it fills government forms for you, powered by Gemini in 4 languages, live on Vercel"></a>

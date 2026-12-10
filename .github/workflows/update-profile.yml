@@ -1,0 +1,74 @@
+name: Update profile cards
+
+# Redraws the live cards (header numbers, Training Run, year, languages) from fresh GitHub data.
+# Runs every day at 06:00 IST, and on demand from the Actions tab ("Run workflow").
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Never run two updates at the same time: a second run waits for the first to finish.
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: python -m pip install --quiet pillow fonttools
+
+      - name: Download the fonts (kept out of the repo)
+        run: |
+          mkdir -p "$RUNNER_TEMP/fonts"
+          base=https://raw.githubusercontent.com/google/fonts/main/ofl
+          curl -sSfL -o "$RUNNER_TEMP/fonts/Lora.ttf" "$base/lora/Lora%5Bwght%5D.ttf"
+          curl -sSfL -o "$RUNNER_TEMP/fonts/JetBrainsMono.ttf" "$base/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf"
+
+      - name: Fetch fresh GitHub data and draw the year and languages cards
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SAVE_DATA: data.json
+        run: |
+          python scripts/render.py "$RUNNER_TEMP/cards"
+          cp "$RUNNER_TEMP/cards/year.svg" "$RUNNER_TEMP/cards/languages-3d-wide.svg" cards/
+
+      - name: Draw the header, Training Run, projects and footer, then build in the fonts
+        run: |
+          python scripts/rich.py cards data.json scripts/src-img/avatar-hd.jpg
+          python scripts/embed_fonts.py "$RUNNER_TEMP/fonts"
+
+      - name: Save, only if a card actually changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards assets
+          if git diff --staged --quiet; then
+            echo "No card changed today, nothing to save."
+            exit 0
+          fi
+          git commit -m "Update profile cards"
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "Saved on attempt $attempt."
+              exit 0
+            fi
+            echo "GitHub was busy, trying again in 10 seconds..."
+            sleep 10
+          done
+          echo "Could not save after 3 attempts." >&2
+          exit 1

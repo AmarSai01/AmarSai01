@@ -1,0 +1,12 @@
+# local design work and tools, not part of the profile
+demo/
+.claude/
+.playwright-mcp/
+# fetched each run, not saved
+data.json
+__pycache__/
+# fonts are downloaded during the update, never stored here
+*.ttf
+*.otf
+*.woff
+*.woff2

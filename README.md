@@ -34,27 +34,27 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://housepriceinsight.amarsai.in"><img src="cards/project-houseprice-insight.svg" alt="houseprice-insight: Bengaluru house price prediction, R² 0.69 on unseen homes, live"></a>
-      <p align="center"><a href="https://housepriceinsight.amarsai.in"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/AmarSai01/houseprice-insight">Code →</a></p>
+      <p align="center"><a href="https://housepriceinsight.amarsai.in"><img src="assets/aurora/actions/houseprice-insight-live.svg" alt="Open the houseprice-insight live demo" width="50%"></a><a href="https://github.com/AmarSai01/houseprice-insight"><img src="assets/aurora/actions/houseprice-insight-code.svg" alt="View the houseprice-insight code on GitHub" width="50%"></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://vehiorax.amarsai.org"><img src="cards/project-vehicle-damage-detection.svg" alt="vehicle-damage-detection: car damage type from one photo, 72.7% test accuracy"></a>
-      <p align="center"><a href="https://vehiorax.amarsai.org"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/AmarSai01/vehicle-damage-detection">Code →</a></p>
+      <p align="center"><a href="https://vehiorax.amarsai.org"><img src="assets/aurora/actions/vehicle-damage-detection-live.svg" alt="Open the vehicle-damage-detection live demo" width="50%"></a><a href="https://github.com/AmarSai01/vehicle-damage-detection"><img src="assets/aurora/actions/vehicle-damage-detection-code.svg" alt="View the vehicle-damage-detection code on GitHub" width="50%"></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://campusnex.amarsai.in"><img src="cards/project-campusnex.svg" alt="CampusNex: college ERP for attendance, internal marks, exam seating and results, live"></a>
-      <p align="center"><a href="https://campusnex.amarsai.in"><b>Live demo →</b></a></p>
+      <p align="center"><a href="https://campusnex.amarsai.in"><img src="assets/aurora/actions/campusnex-live.svg" alt="Open the CampusNex live demo" width="100%"></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://civicintent.vercel.app"><img src="cards/project-civicintent.svg" alt="civicintent: say what you need and it fills government forms for you, powered by Gemini in 4 languages, live on Vercel"></a>
-      <p align="center"><a href="https://civicintent.vercel.app"><b>Live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/AmarSai01/civicintent">Code →</a></p>
+      <p align="center"><a href="https://civicintent.vercel.app"><img src="assets/aurora/actions/civicintent-live.svg" alt="Open the civicintent live demo" width="50%"></a><a href="https://github.com/AmarSai01/civicintent"><img src="assets/aurora/actions/civicintent-code.svg" alt="View the civicintent code on GitHub" width="50%"></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AmarSai01/nvidia-gpu-ml-jax-labs"><img src="cards/project-nvidia-gpu-ml-jax-labs.svg" alt="nvidia-gpu-ml-jax-labs: GPU-accelerated ML labs on NVIDIA T4"></a>
-      <p align="center"><a href="https://github.com/AmarSai01/nvidia-gpu-ml-jax-labs"><b>Notebooks →</b></a></p>
+      <p align="center"><a href="https://github.com/AmarSai01/nvidia-gpu-ml-jax-labs"><img src="assets/aurora/actions/nvidia-gpu-ml-jax-labs-book.svg" alt="Open the nvidia-gpu-ml-jax-labs notebooks" width="100%"></a></p>
     </td>
     <td width="50%"></td>
   </tr>

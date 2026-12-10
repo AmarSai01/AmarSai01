@@ -7,12 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/amareshwar9347"><img src="assets/aurora/links/linkedin.svg" alt="LinkedIn" height="51"></a>
-  <a href="https://drive.google.com/file/d/1gjPooh4aiCTmnXLFY6qXyze2Iq9x9oSS/view?usp=drivesdk"><img src="assets/aurora/links/resume.svg" alt="Résumé" height="51"></a>
-  <a href="mailto:amarsai9347@gmail.com"><img src="assets/aurora/links/email.svg" alt="Email" height="51"></a>
-    <a href="https://www.skills.google/public_profiles/2d7175ff-dedf-4aa3-87c8-662f51a1434d"><img src="assets/aurora/links/google-skills.svg" alt="Google Skills profile" height="51"></a>
-  <a href="https://x.com/Amarsai93"><img src="assets/aurora/links/x.svg" alt="X" height="51"></a>
-  <a href="https://www.instagram.com/amarsai_1"><img src="assets/aurora/links/instagram.svg" alt="Instagram" height="51"></a>
+  <a href="https://www.linkedin.com/in/amareshwar9347"><img src="assets/aurora/links/linkedin.svg" alt="LinkedIn" height="41"></a>
+  <a href="https://drive.google.com/file/d/1gjPooh4aiCTmnXLFY6qXyze2Iq9x9oSS/view?usp=drivesdk"><img src="assets/aurora/links/resume.svg" alt="Résumé" height="41"></a>
+  <a href="mailto:amarsai9347@gmail.com"><img src="assets/aurora/links/email.svg" alt="Email" height="41"></a>
+    <a href="https://www.skills.google/public_profiles/2d7175ff-dedf-4aa3-87c8-662f51a1434d"><img src="assets/aurora/links/google-skills.svg" alt="Google Skills profile" height="41"></a>
+  <a href="https://x.com/Amarsai93"><img src="assets/aurora/links/x.svg" alt="X" height="41"></a>
+  <a href="https://www.instagram.com/amarsai_1"><img src="assets/aurora/links/instagram.svg" alt="Instagram" height="41"></a>
 </p>
 
 <br>

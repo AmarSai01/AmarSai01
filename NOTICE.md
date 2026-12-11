@@ -1,6 +1,6 @@
 # What the license covers
 
-The MIT license above applies to the code in this repository: the scripts in
+The MIT license in LICENSE applies to the code in this repository: the scripts in
 scripts/ and the GitHub Actions workflow in .github/.
 
 It does not cover my personal content. My photo (scripts/src-img/ and the

@@ -422,7 +422,7 @@ def header(variant="pulse", fname="header.svg", logos_only=True, chip="a", wing=
            ".ring{animation:none}.chipwave,.chiprun{display:none}.chipdot{animation:none}.orbit,.pill{transform:none!important}.tg tspan{font-size:0!important}.tg0 tspan{font-size:16px!important}.tg0 .cur{font-size:0!important}}")
     label = (f"Amareshwar Thuraka. Data science student building ML-powered, full-stack web apps. Open to roles. "
              f"{TOTAL} contributions in the last year, 4 live projects, 6 certifications.")
-    m_svg, m_css = mascot("h", 880, 196 + DY, 32,
+    m_svg, m_css = mascot("h", 919, 202 + DY, 32,
                           "0%,12%{transform:none}18%,34%{transform:translate(-7px,0)}40%,54%{transform:translate(-6px,6px)}60%,82%{transform:translate(0,-1px)}88%,100%{transform:none}",
                           9, "0%,70%,76%,100%{transform:scaleY(1)}73%{transform:scaleY(.1)}",
                           ".pkh{opacity:0;transform-box:fill-box;transform-origin:50% 100%;animation:pkh .9s cubic-bezier(.34,1.56,.64,1) 1.1s forwards}"

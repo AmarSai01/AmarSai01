@@ -1,11 +1,17 @@
 name: Update profile cards
 
 # Redraws the live cards (header numbers, Training Run, year, languages) from fresh GitHub data.
-# Runs every day at 06:00 IST, and on demand from the Actions tab ("Run workflow").
+# Runs every 3 hours, after every push to main (except pushes that only change the cards),
+# and on demand from the Actions tab ("Run workflow").
 
 on:
   schedule:
-    - cron: "30 0 * * *"
+    - cron: "17 */3 * * *"
+  push:
+    branches: [main]
+    paths-ignore:
+      - "cards/**"
+      - "assets/**"
   workflow_dispatch:
 
 permissions:

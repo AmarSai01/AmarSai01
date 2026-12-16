@@ -1,9 +1,12 @@
 name: Update profile cards
 
 # Redraws the live cards (header numbers, Training Run, year, languages) from fresh GitHub data.
-# Runs only when started by hand: Actions tab -> "Run workflow", or `gh workflow run update-profile.yml`.
+# Runs once a day at 06:00 IST, and when started by hand:
+# Actions tab -> "Run workflow", or `gh workflow run update-profile.yml`.
 
 on:
+  schedule:
+    - cron: "30 0 * * *"
   workflow_dispatch:
 
 permissions:

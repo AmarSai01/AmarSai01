@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://professional-portfolio-zeta-one.vercel.app"><img src="assets/aurora/links/professional-portfolio.svg" alt="Professional Portfolio" height="49"></a>
-  <a href="https://amareshwar-portfolio.vercel.app"><img src="assets/aurora/links/personal-portfolio.svg" alt="Personal Portfolio" height="49"></a>
+  <a href="https://amarsai.si"><img src="assets/aurora/links/professional-portfolio.svg" alt="Professional Portfolio" height="49"></a>
+  <a href="https://amarsai.me"><img src="assets/aurora/links/personal-portfolio.svg" alt="Personal Portfolio" height="49"></a>
 </p>
 
 <p align="center">
@@ -18,6 +18,11 @@
     <a href="https://www.skills.google/public_profiles/2d7175ff-dedf-4aa3-87c8-662f51a1434d"><img src="assets/aurora/links/google-skills.svg" alt="Google Skills profile" height="49"></a>
   <a href="https://x.com/Amarsai93"><img src="assets/aurora/links/x.svg" alt="X" height="49"></a>
   <a href="https://www.instagram.com/amarsai_1"><img src="assets/aurora/links/instagram.svg" alt="Instagram" height="49"></a>
+</p>
+
+<p align="center">
+  <a href="https://amarsai.si"><img src="assets/aurora/portfolio/professional.svg" alt="Professional Portfolio preview" width="49%"></a>
+  <a href="https://amarsai.me"><img src="assets/aurora/portfolio/personal.svg" alt="Personal Portfolio preview" width="49%"></a>
 </p>
 
 <br>

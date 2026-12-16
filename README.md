@@ -7,6 +7,11 @@
 </p>
 
 <p align="center">
+  <a href="https://professional-portfolio-zeta-one.vercel.app"><img src="assets/aurora/links/professional-portfolio.svg" alt="Professional Portfolio" height="49"></a>
+  <a href="https://amareshwar-portfolio.vercel.app"><img src="assets/aurora/links/personal-portfolio.svg" alt="Personal Portfolio" height="49"></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/amareshwar9347"><img src="assets/aurora/links/linkedin.svg" alt="LinkedIn" height="49"></a>
   <a href="https://drive.google.com/file/d/1gjPooh4aiCTmnXLFY6qXyze2Iq9x9oSS/view?usp=drivesdk"><img src="assets/aurora/links/resume.svg" alt="Résumé" height="49"></a>
   <a href="mailto:amarsai9347@gmail.com"><img src="assets/aurora/links/email.svg" alt="Email" height="49"></a>

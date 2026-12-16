@@ -7,11 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://amarsai.si"><img src="assets/aurora/links/professional-portfolio.svg" alt="Professional Portfolio" height="49"></a>
-  <a href="https://amarsai.me"><img src="assets/aurora/links/personal-portfolio.svg" alt="Personal Portfolio" height="49"></a>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/amareshwar9347"><img src="assets/aurora/links/linkedin.svg" alt="LinkedIn" height="49"></a>
   <a href="https://drive.google.com/file/d/1gjPooh4aiCTmnXLFY6qXyze2Iq9x9oSS/view?usp=drivesdk"><img src="assets/aurora/links/resume.svg" alt="Résumé" height="49"></a>
   <a href="mailto:amarsai9347@gmail.com"><img src="assets/aurora/links/email.svg" alt="Email" height="49"></a>
@@ -20,10 +15,18 @@
   <a href="https://www.instagram.com/amarsai_1"><img src="assets/aurora/links/instagram.svg" alt="Instagram" height="49"></a>
 </p>
 
-<p align="center">
-  <a href="https://amarsai.si"><img src="assets/aurora/portfolio/professional.svg" alt="Professional Portfolio preview" width="49%"></a>
-  <a href="https://amarsai.me"><img src="assets/aurora/portfolio/personal.svg" alt="Personal Portfolio preview" width="49%"></a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://amarsai.si"><img src="assets/aurora/portfolio/professional.svg" alt="Professional Portfolio preview"></a>
+      <p align="center"><a href="https://amarsai.si"><img src="assets/aurora/links/professional-portfolio.svg" alt="Open the Professional Portfolio" height="49"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://amarsai.me"><img src="assets/aurora/portfolio/personal.svg" alt="Personal Portfolio preview"></a>
+      <p align="center"><a href="https://amarsai.me"><img src="assets/aurora/links/personal-portfolio.svg" alt="Open the Personal Portfolio" height="49"></a></p>
+    </td>
+  </tr>
+</table>
 
 <br>
 

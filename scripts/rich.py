@@ -539,7 +539,7 @@ PROJECTS = [
      "72.7%", "accuracy on new photos", ["TensorFlow", "Keras", "FastAPI", "React"], "TypeScript", "#3178C6", True, ("#FF4FD8", "#FF7A59")),
     ("campusnex", "Product · College ERP", ["Attendance, internal marks, exam seating, results", "for Indian colleges, with low-attendance alerts."],
      "Live", "campusnex.amarsai.in", ["React", "Tailwind", "Supabase", "PostgreSQL"], "JavaScript", "#F1E05A", False, ("#14B8A6", "#34D399")),
-    ("civicintent", "Civic tech", ["Say what you need, and it fills the forms for you.", "Powered by Gemini, in 4 languages."],
+    ("civicintent", "Civic tech", ["Say what you need, and it fills the forms for you.", "Powered by Gemini, in 5 languages."],
      "Live", "on Vercel", ["TypeScript", "Gemini", "Supabase", "Vercel"], "TypeScript", "#3178C6", True, ("#F59E0B", "#FDE047")),
     ("nvidia-gpu-ml-jax-labs", "GPU · Labs", ["GPU-accelerated ML and data analytics labs", "from the Google Cloud × NVIDIA pathways."],
      "14.5×", "faster on GPU", ["JAX", "RAPIDS", "cuML", "XGBoost"], "Jupyter Notebook", "#DA5B0B", True, ("#9BE15D", "#22C55E")),

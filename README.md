@@ -60,7 +60,7 @@
       <p align="center"><a href="https://campusnex.amarsai.in"><img src="assets/aurora/actions/campusnex-live.svg" alt="Open the CampusNex live demo" width="100%"></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://civicintent.amarsai.org"><img src="cards/project-civicintent.svg" alt="civicintent: say what you need and it fills government forms for you, powered by Gemini in 4 languages, live on Vercel"></a>
+      <a href="https://civicintent.amarsai.org"><img src="cards/project-civicintent.svg" alt="civicintent: say what you need and it fills government forms for you, powered by Gemini in 5 languages, live on Vercel"></a>
       <p align="center"><a href="https://civicintent.amarsai.org"><img src="assets/aurora/actions/civicintent-live.svg" alt="Open the civicintent live demo" width="50%"></a><a href="https://github.com/AmarSai01/civicintent"><img src="assets/aurora/actions/civicintent-code.svg" alt="View the civicintent code on GitHub" width="50%"></a></p>
     </td>
   </tr>

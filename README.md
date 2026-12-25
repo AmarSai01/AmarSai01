@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/aurora/about.svg" alt="I’m a final-year B.E. CSE (Data Science) student at MVJ College of Engineering, Bengaluru, Class of ’27. I take ideas from notebook to product: cleaning messy data, training models, measuring them honestly, and shipping them as full-stack apps people can actually open. Four of the projects below are live, and every model score comes from data the model never saw during training. Open to roles." width="100%">
+  <img src="assets/aurora/about.svg" alt="I’m a final-year B.E. CSE (Data Science) student at MVJ College of Engineering, Bengaluru, Class of ’27. I take ideas from notebook to product: cleaning messy data, training models, measuring them honestly, and shipping them as full-stack apps people can actually open. Five of the projects below are live, and every model score comes from data the model never saw during training. Open to roles." width="100%">
 </p>
 
 <p align="center">
@@ -75,6 +75,8 @@
     </td>
   </tr>
 </table>
+
+<p align="center"><a href="https://tokentrim.amarsai.in"><b>TokenTrim</b></a> is a free LLM API cost calculator I built. It compares 36 models and shows the cheapest setup that still meets the quality you need.</p>
 
 ### Activity
 

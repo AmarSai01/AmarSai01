@@ -390,7 +390,7 @@ def header(variant="pulse", fname="header.svg", logos_only=True, chip="a", wing=
                   f'<animate attributeName="opacity" values=".85;0" dur="2.2s" repeatCount="indefinite"/></circle>'
                   f'<circle class="chipdot" cx="{W - 48 - cw + 16:.1f}" cy="86" r="4" fill="{MINT}"/>'
                   f'<text x="{W - 48 - cw + 28:.1f}" y="90.5" font-family="{M}" font-size="11.5" fill="#B7F5D8">{e(t)}</text></g>')
-    stats = [(str(TOTAL), "contributions"), ("4", "live projects"), ("6", "certifications"), (str(REPOS), "public repos")]
+    stats = [(str(TOTAL), "contributions"), ("5", "live projects"), ("6", "certifications"), (str(REPOS), "public repos")]
     x = x0
     for k, (v, lab) in enumerate(stats):
         right += (f'<g class="rise" style="animation-delay:{.6 + k * .08:.2f}s"><text x="{x}" y="422" font-family="{F}" font-size="32" font-weight="600" fill="{INK}">{v}</text>'
@@ -421,7 +421,7 @@ def header(variant="pulse", fname="header.svg", logos_only=True, chip="a", wing=
            + REDUCED + ".rise,.wave,.wavefill{animation:none;opacity:1;stroke-dashoffset:0}.pt,.axes{display:none}.photo{animation:none;opacity:1}"
            ".ring{animation:none}.chipwave,.chiprun{display:none}.chipdot{animation:none}.orbit,.pill{transform:none!important}.tg tspan{font-size:0!important}.tg0 tspan{font-size:16px!important}.tg0 .cur{font-size:0!important}}")
     label = (f"Amareshwar Thuraka. Data science student building ML-powered, full-stack web apps. Open to roles. "
-             f"{TOTAL} contributions in the last year, 4 live projects, 6 certifications.")
+             f"{TOTAL} contributions in the last year, 5 live projects, 6 certifications.")
     m_svg, m_css = mascot("h", 919, 202 + DY, 32,
                           "0%,12%{transform:none}18%,34%{transform:translate(-7px,0)}40%,54%{transform:translate(-6px,6px)}60%,82%{transform:translate(0,-1px)}88%,100%{transform:none}",
                           9, "0%,70%,76%,100%{transform:scaleY(1)}73%{transform:scaleY(.1)}",
@@ -540,9 +540,11 @@ PROJECTS = [
     ("campusnex", "Product · College ERP", ["Attendance, internal marks, exam seating, results", "for Indian colleges, with low-attendance alerts."],
      "Live", "campusnex.amarsai.in", ["React", "Tailwind", "Supabase", "PostgreSQL"], "JavaScript", "#F1E05A", False, ("#14B8A6", "#34D399")),
     ("civicintent", "Civic tech", ["Say what you need, and it fills the forms for you.", "Powered by Gemini, in 4 languages."],
-     "Live", "on Vercel", ["TypeScript", "Gemini", "Supabase", "Vercel"], "TypeScript", "#3178C6", True, ("#4F7DFF", "#22D3EE")),
+     "Live", "on Vercel", ["TypeScript", "Gemini", "Supabase", "Vercel"], "TypeScript", "#3178C6", True, ("#F59E0B", "#FDE047")),
     ("nvidia-gpu-ml-jax-labs", "GPU · Labs", ["GPU-accelerated ML and data analytics labs", "from the Google Cloud × NVIDIA pathways."],
      "14.5×", "faster on GPU", ["JAX", "RAPIDS", "cuML", "XGBoost"], "Jupyter Notebook", "#DA5B0B", True, ("#9BE15D", "#22C55E")),
+    ("tokentrim", "LLM cost check", ["Finds a cheaper AI setup for your LLM API bill", "that still does the job well."],
+     "36", "models compared", ["Next.js", "TypeScript", "Gemini", "PostgreSQL"], "TypeScript", "#3178C6", False, ("#4F7DFF", "#22D3EE")),
 ]
 
 

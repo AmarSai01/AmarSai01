@@ -69,7 +69,10 @@
       <a href="https://github.com/AmarSai01/nvidia-gpu-ml-jax-labs"><img src="cards/project-nvidia-gpu-ml-jax-labs.svg" alt="nvidia-gpu-ml-jax-labs: GPU-accelerated ML labs on NVIDIA T4"></a>
       <p align="center"><a href="https://github.com/AmarSai01/nvidia-gpu-ml-jax-labs"><img src="assets/aurora/actions/nvidia-gpu-ml-jax-labs-book.svg" alt="Open the nvidia-gpu-ml-jax-labs notebooks" width="100%"></a></p>
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+      <a href="https://tokentrim.amarsai.in"><img src="cards/project-tokentrim.svg" alt="tokentrim: finds a cheaper AI setup that still meets the quality you need, 36 models compared, live"></a>
+      <p align="center"><a href="https://tokentrim.amarsai.in"><img src="assets/aurora/actions/tokentrim-live.svg" alt="Open the tokentrim live demo" width="100%"></a></p>
+    </td>
   </tr>
 </table>
 

@@ -13,7 +13,7 @@ import urllib.request
 from collections import Counter
 
 USER = "AmarSai01"
-LIVE_PROJECTS = 4  # houseprice-insight, vehicle-damage-detection, campusnex, civicintent
+LIVE_PROJECTS = 5  # houseprice-insight, vehicle-damage-detection, campusnex, civicintent, tokentrim
 F = "'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif"
 INK, MUTE, CARD = "#F2EEFF", "#A59EC0", "#0A0814"
 RAMP = ["#1A1530", "#3B2A7A", "#6E46E0", "#B45CF0", "#FF6FDC"]  # empty -> busiest
